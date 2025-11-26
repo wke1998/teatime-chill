@@ -1,0 +1,122 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site.master.cs" Inherits="Order.SiteMaster" %>
+
+<!DOCTYPE html>
+
+<html lang="zh">
+<head runat="server">
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta charset="utf-8" />
+    <base href="<%= ResolveUrl("~/") %>" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>訂餐系統</title>
+    <link href="Content/sweetalert2/sweetalert2.min.css" rel="stylesheet" />
+    <link href="Content/bootstrap/bootstrap.min.css" rel="stylesheet" />
+    <link href="Content/SiteMaster.css" rel="stylesheet" />
+    <link href="Content/PublicStyle.css" rel="stylesheet" />
+    <link href="Content/font-awesome-4.7.0/font-awesome.min.css" rel="stylesheet" />
+    <link href="Content/datatable/datatables.min.css" rel="stylesheet" />
+
+    <style>
+        /*隱藏檔案上傳*/
+        .hidden {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <form runat="server">
+        <asp:ScriptManager ID="ScriptManager1" runat="server"></asp:ScriptManager>
+        <nav style="display: flex;" class="header_menu">
+            <div class="menu_list">
+                <a runat="server" href="Default.aspx" style="color: white;">
+                    <asp:Label ID="Label3" runat="server" Text="首頁"></asp:Label>
+                </a>
+            </div>
+            <div class="menu_list">
+                <a runat="server" href="Menu.aspx" style="color: white;">
+                    <asp:Label ID="Label1" runat="server" Text="菜單管理"></asp:Label>
+                </a>
+            </div>
+            <div class="menu_list">
+                <a runat="server" href="Order_List.aspx" style="color: white;">
+                    <asp:Label ID="Label2" runat="server" Text="訂單管理"></asp:Label>
+                </a>
+            </div>
+            <div style="position: absolute; right: 15px; top: 15px;" runat="server" id="person">
+                <i class="fa fa-user-circle-o" style="color: white;" aria-hidden="true"></i>
+                <asp:Label ID="Label_Person" runat="server" ForeColor="White" Width="55px"></asp:Label>
+            </div>
+        </nav>
+        <asp:ContentPlaceHolder ID="MainContent" runat="server">
+        </asp:ContentPlaceHolder>
+        <footer class="fixed-bottom footer">
+            本網站不負責維運，使用過程中若遇到任何困擾，請自行解決
+        </footer>
+        <script src="Scripts/jquery/jquery-3.7.1.min.js"></script>
+        <script src="Scripts/sweetalert2/sweetalert2.min.js"></script>
+        <script src="Scripts/bootstrap/bootstrap.min.js"></script>
+        <script src="Scripts/datatables.min.js"></script>
+        <div class="modal fade" id="QR-code" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered modal-lg">
+                <div class="modal-content" style="width: 70%; margin: auto;">
+                    <div class="modal-header" style="background: #0959A2; font-weight: bold;">
+                        <h5 class="modal-title" style="color: #ffffff;">請上傳收款QR-Code(限Line Pay)</h5>
+                    </div>
+                    <asp:UpdatePanel ID="UpdatePanel_QRCODE" runat="server">
+                        <ContentTemplate>
+                            <div class="pop_modal">
+                                <asp:FileUpload ID="FileUpload_Qrcode" runat="server" onchange="showCodeName()"
+                                    CssClass="hidden" ClientIDMode="Static" />
+                                <asp:TextBox ID="TextBox_QRCODE_FileName" runat="server" ReadOnly="true" ClientIDMode="Static"
+                                    CssClass="input_non-editable" PlaceHolder="僅接受jpg及png(4MB)" Width="300px"></asp:TextBox>
+                                <asp:Button ID="Choose_QRCODE_Button" runat="server" Text="選擇檔案" CssClass="btn_primary_s"
+                                    OnClientClick="document.getElementById('FileUpload_Qrcode').click();return false"
+                                    Width="100px" />
+                            </div>
+                            <div class="modal-footer">
+                                <asp:Button ID="Button_QRCODE_Close" runat="server" CssClass="btn_noeffect_s" data-bs-dismiss="modal" Text="Close" />
+                                <asp:Button ID="Button_QRCODE_Save" runat="server" CssClass="btn_special02_s" Text="Save" OnClick="Button_QRCODE_Save_Click" />
+                            </div>
+                        </ContentTemplate>
+                        <Triggers>
+                            <asp:PostBackTrigger ControlID="Button_QRCODE_Save" />
+                        </Triggers>
+                    </asp:UpdatePanel>
+                </div>
+            </div>
+        </div>
+        <script>
+            function showCodeName() {
+                var fileInput, fileInfo;
+                fileInput = document.getElementById('FileUpload_Qrcode');
+                fileInfo = document.getElementById('TextBox_QRCODE_FileName');
+
+                var file = fileInput.files[0];
+
+                if (file) {
+                    var validFiles = ['jpg', 'jpeg', 'png'];
+                    var fileFormat = file.name.split('.').pop().toLowerCase(); /*用 pop 取出陣列的最後一個元素，也就是副檔名*/
+                    if (!validFiles.includes(fileFormat)) {
+                        alert('僅接受 jpg 及 png 檔案!');
+                        fileInput.value = "";
+                        fileInfo.value = "";
+                        return;
+                    }
+
+                    var maxsize = 4 * 1024 * 1024;
+                    if (file.size > maxsize) {
+                        alert('檔案大小不能超過4MB!');
+                        fileInput.value = "";
+                        fileInfo.value = "";
+                        return;
+                    }
+                    fileInfo.value = file.name;
+
+                } else {
+                    fileInfo.value = "";
+                }
+            }
+        </script>
+    </form>
+</body>
+</html>

@@ -1,0 +1,624 @@
+/*外部字體*/
+@import url(//fonts.googleapis.com/earlyaccess/notosanstc.css);
+
+
+/* 主要文字：字型、顏色、字級、行高 */
+body {
+    font-family: 'Noto Sans TC', '微軟正黑體', 'sans-serif';
+    color: #333;
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+    body a {
+        font-family: 'Noto Sans TC', '微軟正黑體', 'sans-serif';
+        color: #007bff;
+        font-size: 18px;
+        line-height: 1.5;
+    }
+
+        body a:hover {
+            font-family: 'Noto Sans TC', '微軟正黑體', 'sans-serif';
+            color: #039BE5;
+            font-size: 18px;
+            line-height: 1.5;
+            text-decoration: underline;
+        }
+
+
+
+/* 標題字型 */
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Noto Sans TC', '微軟正黑體', 'sans-serif';
+}
+
+/* 標題文字：顏色、字級、行高 */
+h1 {
+    color: #333;
+    padding: 10px 10px 10px 20px;
+    font-size: 36px; /* 較大 */
+    line-height: 1.2;
+    font-weight: 600;
+}
+
+h2 {
+    color: #039BE5;
+    font-size: 24px; /* 中等 */
+    line-height: 1.2;
+    font-weight: 400;
+    padding: 0px 0px 0px 20px;
+}
+
+h3 {
+    color: #333;
+    font-size: 20px; /* 較小 */
+    line-height: 1.2;
+    font-weight: 500;
+    padding: 0px 0px 0px 20px;
+}
+
+h4 {
+    color: #333;
+    font-size: 18px; /* 較小 */
+    line-height: 1.5;
+    font-weight: 500;
+    padding: 0px 0px 0px 20px;
+}
+
+h5 {
+    color: #039BE5;
+    font-size: 16px; /* 較小 */
+    line-height: 1.5;
+    font-weight: 500;
+    padding: 0px 0px 0px 20px;
+}
+
+h6 {
+    color: #039BE5;
+    font-size: 14px; /* 較小 */
+    line-height: 1.5;
+    font-weight: 500;
+    padding: 0px 0px 0px 20px;
+}
+
+
+
+/* 段落文字：顏色、字級、行高 */
+/*一般文字*/
+p {
+    font-size: 18px;
+    line-height: 1.5;
+    color: #333;
+}
+
+/*特殊內容1*/
+.info_text-a {
+    color: #0959A2; /* 深藍色 */
+}
+
+/*特殊內容2*/
+.info_text-b {
+    color: #77B82C; /* 亮綠色 */
+}
+
+/*警告文字1*/
+.special_text-a {
+    color: #FF6B00; /* 亮橘色 */
+}
+
+/*警告文字2-小字*/
+.special_text-b {
+    font-size: 14px;
+    color: #FF6B00; /* 亮橘色 */
+}
+
+/*其他說明文字*/
+.secondary-text {
+    font-size: 14px; /* 較小 */
+    color: #666; /* 深灰色 */
+}
+
+
+/* 按鈕 */
+.btn_primary {
+    font-family: 'Noto Sans TC', '微軟正黑體', 'sans-serif';
+    display: inline-block;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+    color: #fff;
+    background-color: #039BE5;
+    border: 2px solid #039BE5;
+    font-size: 16px;
+    margin: 0px 1px;
+}
+
+    .btn_primary:hover {
+        background-color: #0959A2;
+        border: 2px solid #0959A2;
+    }
+
+
+.btn_secondary01 {
+    font-family: 'Noto Sans TC', '微軟正黑體', 'sans-serif';
+    display: inline-block;
+    padding: 8px 16px;
+    border: 2px solid #039BE5;
+    border-radius: 5px;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+    color: #039BE5;
+    background-color: #FFF;
+    font-size: 16px;
+    margin: 0px 1px;
+}
+
+    .btn_secondary01:hover {
+        background-color: #0959A2;
+        border: 2px solid #0959A2;
+        color: #FFF;
+    }
+
+
+.btn_secondary02 {
+    font-family: 'Noto Sans TC', '微軟正黑體', 'sans-serif';
+    display: inline-block;
+    padding: 8px 16px;
+    border: 2px solid #777;
+    border-radius: 5px;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+    color: #666;
+    background-color: #FFF;
+    font-size: 16px;
+    margin: 0px 1px;
+}
+
+    .btn_secondary02:hover {
+        background-color: #0959A2;
+        border: 2px solid #0959A2;
+        color: #FFF;
+    }
+
+
+.btn_special01 {
+    font-family: 'Noto Sans TC', '微軟正黑體', 'sans-serif';
+    display: inline-block;
+    padding: 8px 16px;
+    border: 2px solid #FFA723;
+    border-radius: 5px;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+    color: #FF8832;
+    background-color: #FFF;
+    font-size: 16px;
+    margin: 0px 1px;
+}
+
+    .btn_special01:hover {
+        background-color: #FDF2E1;
+        border: 2px solid #FFA723;
+        color: #FF8832;
+    }
+
+
+.btn_special02 {
+    font-family: 'Noto Sans TC', '微軟正黑體', 'sans-serif';
+    display: inline-block;
+    padding: 8px 16px;
+    border: 2px solid #77B82C;
+    border-radius: 5px;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+    color: #77B82C;
+    background-color: #FFF;
+    font-size: 16px;
+    margin: 0px 1px;
+}
+
+    .btn_special02:hover {
+        background-color: #F0F9E5;
+        border: 2px solid #77B82C;
+        color: #68AB1A;
+    }
+
+.btn_noeffect {
+    font-family: 'Noto Sans TC', '微軟正黑體', 'sans-serif';
+    display: inline-block;
+    padding: 8px 16px;
+    border: 2px solid #B9B9B9;
+    border-radius: 5px;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+    color: #FFF; /* 白色 */
+    background-color: #B9B9B9;
+    font-size: 16px;
+    margin: 0px 1px;
+}
+
+
+
+/* 小型按鈕，建議使用於表格類空間較小的版面中 */
+/*若遇多顆按鈕排列，且權重相當，請先使用.btn_secondary01_s，使閱讀舒適*/
+/*藍色底小型按鈕*/
+.btn_primary_s {
+    font-family: 'Noto Sans TC', '微軟正黑體', 'sans-serif';
+    display: inline-block;
+    padding: 4px 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+    color: #fff;
+    background-color: #039BE5;
+    border: 2px solid #039BE5;
+    font-size: 14px;
+    margin: 0px 1px;
+}
+
+    .btn_primary_s:hover {
+        background-color: #0959A2;
+        border: 2px solid #0959A2;
+    }
+
+/*藍色框小型按鈕*/
+.btn_secondary01_s {
+    font-family: 'Noto Sans TC', '微軟正黑體', 'sans-serif';
+    display: inline-block;
+    padding: 4px 10px;
+    border: 2px solid #469beb;
+    border-radius: 5px;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+    color: #469beb;
+    background-color: #f9fcff;
+    font-size: 14px;
+    margin: 0px 1px;
+}
+
+    .btn_secondary01_s:hover {
+        background-color: #0959A2;
+        border: 2px solid #0959A2;
+        color: #FFF;
+    }
+
+/*灰色框小型按鈕*/
+.btn_secondary02_s {
+    font-family: 'Noto Sans TC', '微軟正黑體', 'sans-serif';
+    display: inline-block;
+    padding: 4px 10px;
+    border: 2px solid #999;
+    border-radius: 5px;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+    color: #777;
+    background-color: #fcfcfc;
+    font-size: 14px;
+    margin: 0px 1px;
+}
+
+    .btn_secondary02_s:hover {
+        background-color: #0959A2;
+        border: 2px solid #0959A2;
+        color: #FFF;
+    }
+
+/*橘色框小型按鈕*/
+.btn_special01_s {
+    font-family: 'Noto Sans TC', '微軟正黑體', 'sans-serif';
+    display: inline-block;
+    padding: 4px 10px;
+    border: 1px solid #FFA723;
+    border-radius: 5px;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+    color: #FF8832;
+    background-color: #FFF;
+    font-size: 14px;
+    margin: 0px 1px;
+}
+
+    .btn_special01_s:hover {
+        background-color: #FDF2E1;
+        border: 2px solid #FFA723;
+        color: #FF8832;
+    }
+
+/*綠色框小型按鈕*/
+.btn_special02_s {
+    font-family: 'Noto Sans TC', '微軟正黑體', 'sans-serif';
+    display: inline-block;
+    padding: 4px 10px;
+    border: 2px solid #77B82C;
+    border-radius: 5px;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+    color: #77B82C;
+    background-color: #FFF;
+    font-size: 14px;
+    margin: 0px 1px;
+}
+
+    .btn_special02_s:hover {
+        background-color: #F0F9E5;
+        border: 2px solid #77B82C;
+        color: #68AB1A;
+    }
+
+/*紅色框小型按鈕*/
+.btn_danger_s {
+    font-family: 'Noto Sans TC', '微軟正黑體', 'sans-serif';
+    display: inline-block;
+    padding: 4px 10px;
+    border: 1px solid #f91a2e;
+    border-radius: 5px;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+    color: #f91a2e;
+    background-color: #FFF;
+    font-size: 14px;
+    margin: 0px 1px;
+}
+
+    .btn_danger_s:hover {
+        background-color: #f1bfbf;
+        border: 2px solid #f91a2e;
+        color: #dc3545;
+    }
+
+/*灰色滿底小型按鈕*/
+.btn_noeffect_s {
+    font-family: 'Noto Sans TC', '微軟正黑體', 'sans-serif';
+    display: inline-block;
+    padding: 4px 10px;
+    border: 2px solid #B9B9B9;
+    border-radius: 5px;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+    color: #FFF;
+    background-color: #B9B9B9;
+    font-size: 14px;
+    margin: 0px 1px;
+}
+
+
+
+/*輸入欄位*/
+.input_style {
+    font-size: 18px;
+    color: #333;
+    line-height: 1.7;
+    border: #B9B9B9 solid 1px;
+    padding: 0px 8px;
+    outline: none; /*取消輪廓*/
+    border-radius: 5px;
+}
+
+    /* 焦點focus */
+    .input_style:focus {
+        border: #039BE5 solid 1px;
+    }
+
+/* 不可編輯 */
+.input_non-editable {
+    font-size: 18px;
+    color: #333;
+    line-height: 1.7;
+    border: #B9B9B9 solid 1px;
+    padding: 0px 8px;
+    outline: none; /*取消輪廓*/
+    background-color: #ddd;
+    border-radius: 5px;
+    user-select: text; /*能選取文字*/
+}
+
+
+
+/* 表格樣式*/
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 40px; /* 表格與下方元素的間距 */
+}
+
+/* 表頭樣式 */
+th {
+    background-color: #0959A2;
+    color: #fff;
+    border: 1px solid #DDD;
+    padding: 10px 20px 10px 20px;
+    text-align: left;
+    font-weight: 400;
+}
+
+/* 表格單元格樣式 */
+td {
+    border: 1px solid #DDD;
+    padding: 10px 20px 10px 20px;
+}
+
+/* 偶數行的背景顏色 */
+tr:nth-child(even) td {
+    background-color: #FFF;
+}
+
+/* 奇數行的背景顏色 */
+tr:nth-child(odd) td {
+    background-color: #F6F6F6;
+}
+
+
+/*頁籤*/
+.tabs_bar {
+    display: flex;
+    /*flex-wrap: wrap;*/
+    /*justify-content: center;*/
+    -moz-column-gap: 5px;
+    column-gap: 10px;
+    /*max-width: 300px;*/
+    width: 100%;
+    margin-left: 4%;
+}
+
+    .tabs_bar a {
+        padding: 0.5em 0.75em;
+        color: #ccc;
+        border: 1px solid #ccc;
+        border-bottom: unset;
+        border-top-left-radius: 5px;
+        border-top-right-radius: 5px;
+        cursor: pointer;
+        order: 0;
+        margin: 0 5px; /* 設置左右間隔 */
+    }
+
+    .tabs_bar .default {
+        color: #039BE5;
+        transform: translateY(1px);
+        padding: 0.5em 0.75em;
+        color: #ccc;
+        border: 1px solid #ccc;
+        border-bottom: unset;
+        border-top-left-radius: 5px;
+        border-top-right-radius: 5px;
+        cursor: pointer;
+        order: 0;
+        background-color: #FFF;
+    }
+
+    .tabs_bar a:hover {
+        color: #FFF;
+        background-color: #039BE5;
+    }
+
+    .tabs_bar .Clicked {
+        color: #039BE5;
+        background-color: white;
+        transform: translateY(1px);
+        padding: 0.5em 0.75em;
+        border: 1px solid #ccc;
+        border-bottom: unset;
+        border-top-left-radius: 5px;
+        border-top-right-radius: 5px;
+    }
+
+
+    .tabs_bar input[type=submit]:hover {
+        color: #FFF;
+        background-color: #039BE5;
+    }
+
+    .tabs_bar .tab-content {
+        display: none;
+        padding: 1em;
+        width: 100%;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        order: 1;
+    }
+
+.tab-content {
+    padding: 1em;
+    width: 100%;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    order: 1;
+}
+
+/*頁籤圖表框線*/
+.tab_table_border {
+    border: 1px solid #ccc;
+    background-color: #FFF;
+    width: 95%;
+    margin: auto;
+    margin-bottom: 1%;
+}
+
+
+/*頁碼*/
+.pagination {
+    display: flex;
+    list-style: none;
+    padding: 0;
+}
+
+    .pagination input[type=submit] {
+        text-decoration: none;
+        padding: 12px 10px 5px 10px;
+        border: 1px solid #ccc;
+        border-radius: 3px;
+        color: #333;
+        background-color: #FFF;
+    }
+
+        .pagination input[type=submit]:hover {
+            background-color: #CDEDFF;
+        }
+
+.btn-primary1 {
+    text-decoration: none;
+    padding: 3px 10px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    color: #333;
+    background-color: #FFF;
+}
+
+
+    .btn-primary1:hover {
+        background-color: #CDEDFF;
+        text-decoration: none;
+        color: #333;
+    }
+
+/*頁碼固定*/
+.btn-primary2 {
+    text-decoration: none;
+    padding: 3px 10px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    color: #333;
+    background-color: #CDEDFF;
+}
+
+/*下10頁顯示*/
+.btn-primary3 {
+    text-decoration: none;
+    padding: 3px 3px 3px 0px;
+    color: #333;
+}
+
+    .btn-primary3 a:hover {
+        padding: 3px 3px 3px 0px;
+        color: #039BE5;
+    }
+
+.required-star::after {
+    content: "*";
+    color: red;
+    margin-left: 2px;
+}
+
+
+/*彈出式視窗*/
+.pop_modal {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding: 10px;
+}
